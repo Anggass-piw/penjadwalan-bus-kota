@@ -1,6 +1,12 @@
 # penjadwalan-bus-kota
 
+![Language](https://img.shields.io/badge/Language-Python-3776AB?style=flat-square)
+![Category](https://img.shields.io/badge/Domain-Transportasi%20%26%20Mobilitas-6366F1?style=flat-square)
+![Portfolio](https://img.shields.io/badge/Portfolio-Indonesia%20Applied%20Math-0F172A?style=flat-square)
+
 Optimasi headway bus per jam dan penjadwalan blok jam awak bus dengan MILP (PuLP) untuk meminimalkan jumlah bus operasi.
+
+![Preview penjadwalan-bus-kota](assets/preview.png)
 
 ## Struktur Proyek
 
@@ -38,3 +44,7 @@ dsb.) dengan skema kolom yang sama.
 ## Lisensi
 
 MIT
+
+---
+
+> Bagian dari portofolio **100 Proyek Matematika Terapan & Pemodelan Data Indonesia** oleh [@Anggass-piw](https://github.com/Anggass-piw).
