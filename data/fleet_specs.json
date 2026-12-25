@@ -1,0 +1,11 @@
+{
+  "corridor": "Koridor 1",
+  "capacity": 80,
+  "fleet_size": 12,
+  "load_factor": 0.85,
+  "min_headway_min": 5,
+  "max_headway_min": 30,
+  "layover_min": 15,
+  "max_hours_per_bus": 9,
+  "operating_cost_per_km_idr": 9500
+}
